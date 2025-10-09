@@ -1,8 +1,8 @@
 package ru.stepup.oop2;
 
 public final class Fraction extends Number {
-    private int numerator;
-    private int denominator;
+    private final int numerator;
+    private final int denominator;
 
     public Fraction(int numerator, int denominator) {
         if (denominator <= 0) {
@@ -45,6 +45,7 @@ public final class Fraction extends Number {
         }
         return a;
     }
+
     public int intValue() {
         return numerator / denominator;
     }
@@ -60,8 +61,9 @@ public final class Fraction extends Number {
     public double doubleValue() {
         return (double) numerator / denominator;
     }
+
     public String toString() {
-    return numerator + "/" + denominator;
+        return numerator + "/" + denominator;
     }
 
 }

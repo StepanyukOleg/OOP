@@ -47,14 +47,23 @@ public class Theme8 {
             System.out.println(m + " длина: " + m.getLength());
         }
     }
-    public static void Theme8_Task4() {
-        Fraction A = new Fraction(1000000,33);
+
+    public static void Theme8_Task5() {
+        Fraction A = new Fraction(1000000, 33);
 
         System.out.println(A.intValue());
         System.out.println(A.longValue());
         System.out.println(A.floatValue());
         System.out.println(A.doubleValue());
         System.out.println(A);
+    }
+
+    public static double sumAll(Number... numbers) {
+        double sum = 0.0;
+        for (Number n : numbers) {
+            sum += n.doubleValue();
+        }
+        return sum;
     }
 
 }
