@@ -1,6 +1,6 @@
 package ru.stepup.oop1;
-
-public class Line {
+import ru.stepup.oop3.Measurable;
+public class Line implements Measurable {
 
     public Point start;
     public Point end;

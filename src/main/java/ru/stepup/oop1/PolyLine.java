@@ -1,8 +1,9 @@
 package ru.stepup.oop1;
 
 import java.util.Arrays;
+import ru.stepup.oop3.Measurable;
 
-public class PolyLine {
+public class PolyLine implements Measurable {
     public Point[] points;
     public PolyLine(Point... points) {
         this.points = points;

@@ -6,6 +6,7 @@ import ru.stepup.oop1.PolyLine;
 import ru.stepup.oop2.Fraction;
 import ru.stepup.oop2.Student;
 import ru.stepup.oop3.ClosedPolyLine;
+import ru.stepup.oop3.Measurable;
 import ru.stepup.oop3.Point3D;
 
 public class Main {
@@ -27,6 +28,9 @@ public class Main {
         Theme8_Task1();
         System.out.println("\n-------------------\nТема 8. Задание 2.\n-------------------\n");
         Theme8_Task2();
+        System.out.println("\n-------------------\nТема 8. Задание 3.\n-------------------\n");
+        Theme8_Task3();
+        printLengths();
     }
 
     public static void Theme6_Task1() {
@@ -175,6 +179,24 @@ public class Main {
         System.out.println("Длина PolyLine: " + polyLine.length());
         System.out.println("Длина ClosedPolyLine: " + closedPolyLine.length());
 
+    }
+
+    public static void Theme8_Task3() {
+        Point p1 = new Point(0, 0);
+        Point p2 = new Point(3, 0);
+        Point p3 = new Point(3, 4);
+
+        PolyLine polyLine = new PolyLine(p1, p2, p3);
+        ClosedPolyLine closedPolyLine = new ClosedPolyLine(p1, p2, p3);
+
+        printLengths(polyLine, closedPolyLine);
+
+    }
+
+    public static void printLengths(Measurable... measurables) {
+        for (Measurable m : measurables) {
+            System.out.println(m + " длина: " + m.getLength());
+        }
     }
 }
 

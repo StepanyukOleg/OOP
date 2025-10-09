@@ -18,5 +18,10 @@ public class ClosedPolyLine extends PolyLine {
         }
         return baseLength;
     }
-
+    public double getLength() {
+        return  length();
+    }
+    public String toString() {
+        return "ClosedPolyLine " + java.util.Arrays.toString(points);
+    }
 }
