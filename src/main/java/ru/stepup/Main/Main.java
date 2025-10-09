@@ -5,6 +5,7 @@ import ru.stepup.oop1.Line;
 import ru.stepup.oop1.PolyLine;
 import ru.stepup.oop2.Fraction;
 import ru.stepup.oop2.Student;
+import ru.stepup.oop3.Point3D;
 
 public class Main {
     public static void main(String[] args) {
@@ -20,6 +21,9 @@ public class Main {
         Theme7_Task1();
         System.out.println("\n-------------------\nТема 7. Задание 3.\n-------------------\n");
         Theme7_Task3();
+
+        System.out.println("\n-------------------\nТема 8. Задание 1.\n-------------------\n");
+        Theme8_Task1();
     }
 
     public static void Theme6_Task1() {
@@ -146,6 +150,14 @@ public class Main {
         System.out.println(s1.getGrades());
         System.out.println("Имя студента: " + name);
 
+    }
+
+    public static void Theme8_Task1() {
+        Point point1 = new Point(1, 2);
+        Point point2 = new Point3D(3, 4, 5);
+
+        System.out.println(point1);
+        System.out.println(point2);
     }
 }
 
