@@ -1,8 +1,8 @@
 package ru.stepup.MethodsByThemes;
 
-import ru.stepup.oop1.Line;
-import ru.stepup.oop1.Point;
-import ru.stepup.oop1.PolyLine;
+import ru.stepup.gheomeyry.Line;
+import ru.stepup.gheomeyry.Point;
+import ru.stepup.gheomeyry.PolyLine;
 
 public class Theme6 {
     public static void Theme6_Task1() {

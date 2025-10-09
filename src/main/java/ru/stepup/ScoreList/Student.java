@@ -1,12 +1,12 @@
-package ru.stepup.oop2;
+package ru.stepup.ScoreList;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
 public class Student {
-    private String name;
-    private List<Integer> grades;
+    private final String name;
+    private final List<Integer> grades;
 
     //Конструктор для имени
     public Student(String name) {
@@ -15,6 +15,7 @@ public class Student {
         }
         this.name = name;
         this.grades = new ArrayList<>();
+
     }
 
     //Конструктор для имени и массива оценок
@@ -42,8 +43,7 @@ public class Student {
 
     //ПОлучение копии списка оценок
     public List<Integer> getGrades() {
-        return
-                Collections.unmodifiableList(grades);
+        return Collections.unmodifiableList(grades);
     }
 
     //Текстовое представление

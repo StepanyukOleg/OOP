@@ -1,11 +1,11 @@
 package ru.stepup.MethodsByThemes;
 
-import ru.stepup.oop1.Point;
-import ru.stepup.oop1.PolyLine;
-import ru.stepup.oop3.ClosedPolyLine;
-import ru.stepup.oop3.Measurable;
-import ru.stepup.oop3.Point3D;
-import ru.stepup.oop2.Fraction;
+import ru.stepup.gheomeyry.Point;
+import ru.stepup.gheomeyry.PolyLine;
+import ru.stepup.gheomeyry.ClosedPolyLine;
+import ru.stepup.gheomeyry.Measurable;
+import ru.stepup.gheomeyry.Point3D;
+import ru.stepup.arithmetic.Fraction;
 
 public class Theme8 {
     public static void Theme8_Task1() {

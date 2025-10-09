@@ -1,8 +1,4 @@
-package ru.stepup.oop3;
-
-import ru.stepup.oop1.Point;
-import ru.stepup.oop1.PolyLine;
-
+package ru.stepup.gheomeyry;
 
 public class ClosedPolyLine extends PolyLine {
     public ClosedPolyLine(Point... points) {

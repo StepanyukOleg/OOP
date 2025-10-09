@@ -1,6 +1,6 @@
 package ru.stepup.Main;
 
-import ru.stepup.oop2.Fraction;
+import ru.stepup.arithmetic.Fraction;
 
 import static ru.stepup.MethodsByThemes.Theme8.sumAll;
 

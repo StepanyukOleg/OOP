@@ -1,7 +1,6 @@
-package ru.stepup.oop1;
+package ru.stepup.gheomeyry;
 
 import java.util.Arrays;
-import ru.stepup.oop3.Measurable;
 
 public class PolyLine implements Measurable {
     public Point[] points;

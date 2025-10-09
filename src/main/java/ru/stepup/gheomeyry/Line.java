@@ -1,5 +1,5 @@
-package ru.stepup.oop1;
-import ru.stepup.oop3.Measurable;
+package ru.stepup.gheomeyry;
+
 public class Line implements Measurable {
 
     public Point start;

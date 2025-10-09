@@ -1,4 +1,4 @@
-package ru.stepup.oop1;
+package ru.stepup.gheomeyry;
 
 public class Point {
     public int x;

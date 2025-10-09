@@ -1,7 +1,7 @@
 package ru.stepup.MethodsByThemes;
 
-import ru.stepup.oop2.Fraction;
-import ru.stepup.oop2.Student;
+import ru.stepup.arithmetic.Fraction;
+import ru.stepup.ScoreList.Student;
 
 public class Theme7 {
     public static void Theme7_Task1() {

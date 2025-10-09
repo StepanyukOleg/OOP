@@ -1,6 +1,4 @@
-package ru.stepup.oop3;
-
-import ru.stepup.oop1.Point;
+package ru.stepup.gheomeyry;
 
 public class Point3D extends Point {
     public int z;
