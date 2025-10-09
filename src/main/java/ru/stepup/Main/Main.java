@@ -22,5 +22,7 @@ public class Main {
         System.out.println("\n-------------------\nТема 8. Задание 3.\n-------------------\n");
         ru.stepup.MethodsByThemes.Theme8.Theme8_Task3();
         ru.stepup.MethodsByThemes.Theme8.printLengths();
+        System.out.println("\n-------------------\nТема 8. Задание 4.\n-------------------\n");
+        ru.stepup.MethodsByThemes.Theme8.Theme8_Task4();
     }
 }

@@ -5,6 +5,7 @@ import ru.stepup.oop1.PolyLine;
 import ru.stepup.oop3.ClosedPolyLine;
 import ru.stepup.oop3.Measurable;
 import ru.stepup.oop3.Point3D;
+import ru.stepup.oop2.Fraction;
 
 public class Theme8 {
     public static void Theme8_Task1() {
@@ -46,4 +47,16 @@ public class Theme8 {
             System.out.println(m + " длина: " + m.getLength());
         }
     }
+    public static void Theme8_Task4() {
+        Fraction A = new Fraction(1000000,33);
+
+        System.out.println(A.intValue());
+        System.out.println(A.longValue());
+        System.out.println(A.floatValue());
+        System.out.println(A.doubleValue());
+        System.out.println(A);
+    }
+
 }
+
+
