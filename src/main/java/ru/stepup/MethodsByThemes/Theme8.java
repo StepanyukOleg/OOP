@@ -1,0 +1,49 @@
+package ru.stepup.MethodsByThemes;
+
+import ru.stepup.oop1.Point;
+import ru.stepup.oop1.PolyLine;
+import ru.stepup.oop3.ClosedPolyLine;
+import ru.stepup.oop3.Measurable;
+import ru.stepup.oop3.Point3D;
+
+public class Theme8 {
+    public static void Theme8_Task1() {
+        Point point1 = new Point(1, 2);
+        Point point2 = new Point3D(3, 4, 5);
+
+        System.out.println(point1);
+        System.out.println(point2);
+
+    }
+
+    public static void Theme8_Task2() {
+        Point p1 = new Point(0, 0);
+        Point p2 = new Point(3, 0);
+        Point p3 = new Point(3, 4);
+
+        PolyLine polyLine = new PolyLine(p1, p2, p3);
+        ClosedPolyLine closedPolyLine = new ClosedPolyLine(p1, p2, p3);
+
+        System.out.println("Длина PolyLine: " + polyLine.length());
+        System.out.println("Длина ClosedPolyLine: " + closedPolyLine.length());
+
+    }
+
+    public static void Theme8_Task3() {
+        Point p1 = new Point(0, 0);
+        Point p2 = new Point(3, 0);
+        Point p3 = new Point(3, 4);
+
+        PolyLine polyLine = new PolyLine(p1, p2, p3);
+        ClosedPolyLine closedPolyLine = new ClosedPolyLine(p1, p2, p3);
+
+        printLengths(polyLine, closedPolyLine);
+
+    }
+
+    public static void printLengths(Measurable... measurables) {
+        for (Measurable m : measurables) {
+            System.out.println(m + " длина: " + m.getLength());
+        }
+    }
+}
