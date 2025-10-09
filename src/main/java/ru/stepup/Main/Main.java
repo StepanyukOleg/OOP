@@ -34,6 +34,8 @@ public class Main {
         System.out.println("3.6 + 49/12 + 3 + 3/2 = " + sumAll(3.6, new Fraction(49, 12), 3, new Fraction(3, 2)));
         System.out.println("1/3 + 1 = " + sumAll(new Fraction(1, 3), 1));
 
+        System.out.println("\n-------------------\nТема 8. Раздел 2. Задание 3.\n-------------------\n");
+        ru.stepup.MethodsByThemes.Theme8.Theme8P2_Task3(new String []{"5","8"});
     }
 }
 
