@@ -1,0 +1,35 @@
+package ru.stepup.oop1;
+
+import java.util.Arrays;
+
+public class PolyLine {
+    private Point[] points;
+    public PolyLine() {
+        this.points = new Point[0];
+    }
+    public PolyLine(Point[] points) {
+        this.points = Arrays.copyOf(points, points.length);
+    }
+    public String toString() {
+        return "Линия " + Arrays.toString(points);
+    }
+    public Line[] getLines() {
+        Line[] lines = new Line[points.length - 1];
+        for (int i = 0; i < points.length - 1; i++) {
+            lines[i] = new Line(points[i], points[i+1]);
+        }
+        return lines;
+    }
+    // Метод для получения общей длины полилинии
+    public double getLength() {
+        Line[] lines = getLines();  // Получаем массив линий
+        double length = 0;
+
+        // Проходим по всем линиям и суммируем их длины
+        for (Line line : lines) {
+            length += line.getLength();
+        }
+
+        return length;
+    }
+}
