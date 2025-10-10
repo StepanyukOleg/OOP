@@ -65,6 +65,14 @@ public class Theme8 {
         }
         return sum;
     }
+    public static void Theme8Part2Task4() {
+        Point p1 = new Point(5,6);
+
+        java.awt.Point p2 = new java.awt.Point(8,9);
+
+        System.out.println("Класс по простому имени без указания пакета: " + p1);
+        System.out.println("Класс по полному имени с указанием пакета: " + p2);
+    }
 
 }
 
