@@ -53,6 +53,8 @@ public class Main {
         Theme9.Theme9Task3();
         System.out.println("\n-------------------\nTheme  9. Task 4.\n-------------------\n");
         Theme9.Theme9Task4();
+        System.out.println("\n-------------------\nTheme  9. Part 2. Task 1.\n-------------------\n");
+        Theme9.Theme9Sause();
 
     }
 }
