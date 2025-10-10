@@ -2,6 +2,7 @@ package ru.stepup.MethodsByThemes;
 
 import ru.stepup.gheomeyry.Line;
 import ru.stepup.gheomeyry.Point;
+import ru.stepup.gheomeyry.PolyLine;
 
 public class Theme9 {
     public static void Theme9Task2() {
@@ -24,6 +25,17 @@ public class Theme9 {
         System.out.println(original == cloned);
         System.out.println(original.start == cloned.start);
 
+    }
+
+    public static void Theme9Task4() {
+        Point p1 = new Point(1, 2);
+        Point p2 = new Point(3, 4);
+        Point p3 = new Point(5, 6);
+        PolyLine poly1 = new PolyLine(p1, p2, p3);
+        PolyLine poly2 = new PolyLine(new Point(1, 2), new Point(3, 4), new Point(5, 6));
+
+        System.out.println("Длина: " + poly1.length());
+        System.out.println("Длины ломаных одинаковые - " + poly1.equals(poly2));
     }
 }
 

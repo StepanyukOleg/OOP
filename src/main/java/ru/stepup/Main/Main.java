@@ -51,6 +51,8 @@ public class Main {
         Theme9.Theme9Task2();
         System.out.println("\n-------------------\nTheme  9. Task 3.\n-------------------\n");
         Theme9.Theme9Task3();
+        System.out.println("\n-------------------\nTheme  9. Task 4.\n-------------------\n");
+        Theme9.Theme9Task4();
 
     }
 }

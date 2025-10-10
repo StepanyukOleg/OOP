@@ -4,27 +4,30 @@ import java.util.Arrays;
 
 public class PolyLine implements Measurable {
     public Point[] points;
+
     public PolyLine(Point... points) {
         this.points = points;
     }
- //   private Point[] points;
- //   public PolyLine() {
-  //      this.points = new Point[0];
-  //  }
-  //  public PolyLine(Point[] points) {
+    //   private Point[] points;
+    //   public PolyLine() {
+    //      this.points = new Point[0];
+    //  }
+    //  public PolyLine(Point[] points) {
 
-   //     this.points = Arrays.copyOf(points, points.length);
-  //  }
+    //     this.points = Arrays.copyOf(points, points.length);
+    //  }
     public String toString() {
         return "Линия " + Arrays.toString(points);
     }
+
     public Line[] getLines() {
         Line[] lines = new Line[points.length - 1];
         for (int i = 0; i < points.length - 1; i++) {
-            lines[i] = new Line(points[i], points[i+1]);
+            lines[i] = new Line(points[i], points[i + 1]);
         }
         return lines;
     }
+
     // Метод для получения общей длины полилинии
     public double getLength() {
         Line[] lines = getLines();  // Получаем массив линий
@@ -37,6 +40,7 @@ public class PolyLine implements Measurable {
 
         return length;
     }
+
     public double length() {
         double sum = 0, len1, len2;
         for (int i = 0; i < points.length - 1; i++) {
@@ -45,5 +49,13 @@ public class PolyLine implements Measurable {
             sum += Math.sqrt(len1 * len1 + len2 * len2);
         }
         return sum;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (obj == null || getClass() != obj.getClass()) return false;
+        PolyLine other = (PolyLine) obj;
+        return Arrays.equals(this.points, other.points);
     }
 }
