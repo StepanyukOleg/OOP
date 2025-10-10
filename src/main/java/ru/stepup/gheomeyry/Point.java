@@ -1,6 +1,6 @@
 package ru.stepup.gheomeyry;
 
-public class Point {
+public class Point implements Cloneable {
     public int x;
     public int y;
 
