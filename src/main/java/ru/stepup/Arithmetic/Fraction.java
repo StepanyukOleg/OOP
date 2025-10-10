@@ -1,4 +1,4 @@
-package ru.stepup.arithmetic;
+package ru.stepup.Arithmetic;
 
 public final class Fraction extends Number {
     private final int numerator;

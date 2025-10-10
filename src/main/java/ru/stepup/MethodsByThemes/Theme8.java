@@ -5,8 +5,7 @@ import ru.stepup.gheomeyry.PolyLine;
 import ru.stepup.gheomeyry.ClosedPolyLine;
 import ru.stepup.gheomeyry.Measurable;
 import ru.stepup.gheomeyry.Point3D;
-import ru.stepup.arithmetic.Fraction;
-import ru.stepup.arithmetic.RaisPow;
+import ru.stepup.Arithmetic.Fraction;
 
 public class Theme8 {
     public static void Theme8_Task1() {
@@ -66,14 +65,7 @@ public class Theme8 {
         }
         return sum;
     }
-    public static void Theme8P2_Task3(String[] args) {
-        if (args.length < 2) {
-        System.out.println("Передайте параметры командной строки.");
-        return;
-    }
-    double result = RaisPow.powerFromStrings(args[0], args[1]);
-        System.out.println("Результат: " + result);
-}
+
 }
 
 

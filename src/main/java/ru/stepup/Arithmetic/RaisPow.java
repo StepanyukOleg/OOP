@@ -1,5 +1,4 @@
-package ru.stepup.arithmetic;
-
+package ru.stepup.Arithmetic;
 import static java.lang.Integer.parseInt;
 import static java.lang.Math.pow;
 
@@ -10,4 +9,3 @@ public class RaisPow {
         return pow(x, y);
     }
 }
-
