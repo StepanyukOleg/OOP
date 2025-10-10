@@ -28,7 +28,9 @@ public class Theme6 {
         Line line1 = new Line(start1, end1);
         Line line2 = new Line(start2, end2);
         Line line3 = new Line(end1, start2);
+        Line line4 = new Line(11, 13, 15, 19);
 
+        System.out.println("Линия с 4 координатами: " + line4);
         System.out.println("Исходное состояние line3: " + line3);
 
         line3.getStart().x = 2;
