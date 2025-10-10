@@ -4,7 +4,6 @@ import ru.stepup.Arithmetic.Fraction;
 import ru.stepup.MethodsByThemes.Theme8;
 import ru.stepup.MethodsByThemes.Theme9;
 
-//import static ru.stepup.Arithmetic.RaisPow.powerFromStrings;
 import static ru.stepup.MethodsByThemes.Theme8.sumAll;
 
 
@@ -44,12 +43,14 @@ public class Main {
         //    return;
         // }
         //double result = powerFromStrings(args[0], args[1]);
-       // System.out.println("Result: " + result);
+        // System.out.println("Result: " + result);
         System.out.println("\n-------------------\nTheme  8. Razdel 2. Task 4.\n-------------------\n");
         Theme8.Theme8Part2Task4();
 
         System.out.println("\n-------------------\nTheme  9. Task 2.\n-------------------\n");
         Theme9.Theme9Task2();
+        System.out.println("\n-------------------\nTheme  9. Task 3.\n-------------------\n");
+        Theme9.Theme9Task3();
 
     }
 }
