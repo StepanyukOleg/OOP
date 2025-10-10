@@ -9,7 +9,25 @@ public class Point {
         this.y = y;
     }
 
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (obj == null || getClass() != obj.getClass()) return false;
+        Point point = (Point) obj;
+        return x == point.x && y == point.y;
+    }
+
+    @Override
+    public Point clone() {
+        try {
+            return (Point) super.clone();
+        } catch (CloneNotSupportedException e) {
+            return new Point(this.x, this.y);
+        }
+    }
+
+    @Override
     public String toString() {
-        return "{" + x + ";" + y + "}";
+        return "Point(" + x + ", " + y + ")";
     }
 }
