@@ -1,6 +1,7 @@
 package ru.stepup.Main;
 
 import ru.stepup.Arithmetic.Fraction;
+import ru.stepup.Arithmetic.Sum;
 import ru.stepup.MethodsByThemes.Theme8;
 import ru.stepup.MethodsByThemes.Theme9;
 
@@ -55,6 +56,9 @@ public class Main {
         Theme9.Theme9Task4();
         System.out.println("\n-------------------\nTheme  9. Part 2. Task 1.\n-------------------\n");
         Theme9.Theme9Sause();
+        System.out.println("\n-------------------\nTheme  9. Part 3. Task 1.\n-------------------\n");
+        String[] arguments = {"abcd", "10", "3qq4", "1"};
+        Sum.sum(arguments);
 
     }
 }
