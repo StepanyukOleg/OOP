@@ -1,8 +1,11 @@
 package ru.stepup.MethodsByThemes;
 
-import ru.stepup.collectionsStreamReflection.*;
+import ru.stepup.collectionsStreamReflection.Reverse;
+import ru.stepup.collectionsStreamReflection.bubbleSort;
 
 import java.util.ArrayList;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
 
 public class Theme10 {
     public static void BubbleExample() {
@@ -12,6 +15,7 @@ public class Theme10 {
             System.out.print(num + " ");
         }
     }
+
     public static void ReverseExample() {
         ArrayList<Integer> list = new ArrayList<>();
         list.add(1);
@@ -23,6 +27,10 @@ public class Theme10 {
         Reverse.reverse(list);
 
         System.out.println(list);
+    }
+
+    public static String getStringFromStream(Stream<String> stringStream) {
+        return stringStream.collect(Collectors.joining(" "));
     }
 }
 
