@@ -32,5 +32,8 @@ public class Theme10 {
     public static String getStringFromStream(Stream<String> stringStream) {
         return stringStream.collect(Collectors.joining(" "));
     }
+    public static void printList(ArrayList<Integer> list) {
+        list.forEach(element -> System.out.println(element));
+    }
 }
 
